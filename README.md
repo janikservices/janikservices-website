@@ -87,4 +87,4 @@ A hidden honeypot field (`_gotcha`) is included to discourage bots.
 
 ## Brand colours
 
-The palette follows the Janik Services quote templates: **red `#B42C1A`** (the "Janik Services" wordmark colour in the Nov 2026 Word quote template) with white, plus charcoal (`#111827`) for dark contrast bands. Hover/dark red is `#8E2214`; light red `#F7BDB6` is used for small accents on charcoal so they stay readable.
+The palette follows the Janik Services quote templates: **red `#B42C1A`** (the "Janik Services" wordmark colour in the Nov 2026 Word quote template) with white, plus white and light neutral gray (`#F5F5F4`) surfaces and true neutral charcoal (`#171717`) for the top bar and footer. Hover/dark red is `#8E2214`. Asset paths are relative so the site works both at a domain root and on a GitHub Pages project URL.

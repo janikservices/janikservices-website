@@ -25,14 +25,14 @@
   <meta name="twitter:description" content="Family-owned hydrovac, water truck and vacuum truck services across Northern &amp; Central BC.">
   <meta name="twitter:image" content="https://www.janikservices.ca/assets/images/og-janik-services.jpg">
 
-  <link rel="icon" href="/favicon.ico" sizes="any">
-  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
 
-  <link rel="preload" href="/assets/fonts/barlow-condensed-bold.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" href="/assets/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" as="image" type="image/webp" href="/assets/images/hero-tanker-1800.webp" imagesrcset="/assets/images/hero-tanker-1000.webp 1000w, /assets/images/hero-tanker-1800.webp 1800w" imagesizes="(max-width: 960px) 100vw, 55vw">
-  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="preload" href="assets/fonts/barlow-condensed-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" as="image" type="image/webp" href="assets/images/hero-tanker-1800.webp" imagesrcset="assets/images/hero-tanker-1000.webp 1000w, assets/images/hero-tanker-1800.webp 1800w" imagesizes="100vw">
+  <link rel="stylesheet" href="assets/css/styles.css">
 
   <script type="application/ld+json">
   {
@@ -96,9 +96,15 @@
   <main id="main">
     <!-- Hero -->
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__bg" aria-hidden="false">
+        <picture>
+          <source type="image/webp" srcset="assets/images/hero-tanker-1000.webp 1000w, assets/images/hero-tanker-1800.webp 1800w" sizes="100vw">
+          <img src="assets/images/hero-tanker.jpg" width="1600" height="1200" alt="Janik Services Ltd. tanker truck with tri-axle trailer parked in a yard" fetchpriority="high" decoding="async">
+        </picture>
+      </div>
       <div class="container hero__inner">
         <div class="hero__copy">
-          <p class="eyebrow eyebrow--light">Hydrovac &middot; Water Trucks &middot; Vacuum Trucks</p>
+          <p class="eyebrow">Hydrovac &middot; Water Trucks &middot; Vacuum Trucks</p>
           <h1 id="hero-title">Hydrovac, Potable Water &amp; Wastewater Services Across Northern &amp; Central BC</h1>
           <p class="hero__lead">Efficient and reliable vac &amp; water truck services for residential, commercial and industrial clients, from Vanderhoof to Dease Lake and the surrounding resource corridors.</p>
           <div class="hero__actions">
@@ -114,14 +120,7 @@
             <li>Northern Health approved potable water</li>
           </ul>
         </div>
-        <figure class="hero__media">
-          <picture>
-            <source type="image/webp" srcset="/assets/images/hero-tanker-1000.webp 1000w, /assets/images/hero-tanker-1800.webp 1800w" sizes="(max-width: 960px) 100vw, 55vw">
-            <img src="/assets/images/hero-tanker.jpg" width="1600" height="1200" alt="Janik Services Ltd. tanker truck with tri-axle trailer parked in a yard" fetchpriority="high" decoding="async">
-          </picture>
-        </figure>
       </div>
-      <div class="hazard" aria-hidden="true"></div>
     </section>
 
     <!-- Trust strip -->
@@ -146,8 +145,8 @@
         <div class="cards">
           <article class="card">
             <picture>
-              <source type="image/webp" srcset="/assets/images/hydrovac-truck-winter-daylighting.webp">
-              <img src="/assets/images/hydrovac-truck-winter-daylighting.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Hydrovac truck with boom extended during winter excavation work">
+              <source type="image/webp" srcset="assets/images/hydrovac-truck-winter-daylighting.webp">
+              <img src="assets/images/hydrovac-truck-winter-daylighting.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Hydrovac truck with boom extended during winter excavation work">
             </picture>
             <div class="card__body">
               <h3>Damage-Free Hydro Excavating</h3>
@@ -162,8 +161,8 @@
 
           <article class="card">
             <picture>
-              <source type="image/webp" srcset="/assets/images/potable-water-truck-trailer.webp">
-              <img src="/assets/images/potable-water-truck-trailer.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="White potable water truck and tanker trailer">
+              <source type="image/webp" srcset="assets/images/potable-water-truck-trailer.webp">
+              <img src="assets/images/potable-water-truck-trailer.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="White potable water truck and tanker trailer">
             </picture>
             <div class="card__body">
               <h3>Potable &amp; Non-Potable Water Hauling</h3>
@@ -178,8 +177,8 @@
 
           <article class="card">
             <picture>
-              <source type="image/webp" srcset="/assets/images/tanker-truck-trailer-sewer.webp">
-              <img src="/assets/images/tanker-truck-trailer-sewer.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Tanker trailer marked sewer only, pulled by a black truck">
+              <source type="image/webp" srcset="assets/images/tanker-truck-trailer-sewer.webp">
+              <img src="assets/images/tanker-truck-trailer-sewer.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Tanker trailer marked sewer only, pulled by a black truck">
             </picture>
             <div class="card__body">
               <h3>Waste Water &amp; Vacuum Truck Services</h3>
@@ -194,8 +193,8 @@
 
           <article class="card">
             <picture>
-              <source type="image/webp" srcset="/assets/images/septic-pumping-residential.webp">
-              <img src="/assets/images/septic-pumping-residential.jpg" width="483" height="260" loading="lazy" decoding="async" alt="Technician pumping a residential septic tank with a hose">
+              <source type="image/webp" srcset="assets/images/septic-pumping-residential.webp">
+              <img src="assets/images/septic-pumping-residential.jpg" width="483" height="260" loading="lazy" decoding="async" alt="Technician pumping a residential septic tank with a hose">
             </picture>
             <div class="card__body">
               <h3>Residential Septic Pumping</h3>
@@ -205,8 +204,8 @@
 
           <article class="card">
             <picture>
-              <source type="image/webp" srcset="/assets/images/portable-toilets.webp">
-              <img src="/assets/images/portable-toilets.jpg" width="1000" height="667" loading="lazy" decoding="async" alt="Row of orange portable toilets">
+              <source type="image/webp" srcset="assets/images/portable-toilets.webp">
+              <img src="assets/images/portable-toilets.jpg" width="1000" height="667" loading="lazy" decoding="async" alt="Row of orange portable toilets">
             </picture>
             <div class="card__body">
               <h3>Portable Toilet &amp; Hand Wash Rentals</h3>
@@ -216,8 +215,8 @@
 
           <article class="card">
             <picture>
-              <source type="image/webp" srcset="/assets/images/steam-truck.webp">
-              <img src="/assets/images/steam-truck.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Steam truck in a snowy yard">
+              <source type="image/webp" srcset="assets/images/steam-truck.webp">
+              <img src="assets/images/steam-truck.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Steam truck in a snowy yard">
             </picture>
             <div class="card__body">
               <h3>Steam Truck &amp; Power Wash Services</h3>
@@ -229,17 +228,17 @@
     </section>
 
     <!-- Fleet & Safety -->
-    <section class="section section--dark" id="fleet-safety" aria-labelledby="fleet-title">
+    <section class="section section--alt" id="fleet-safety" aria-labelledby="fleet-title">
       <div class="container fleet">
         <div class="fleet__copy">
-          <p class="eyebrow eyebrow--light">Fleet &amp; Safety</p>
+          <p class="eyebrow">Fleet &amp; Safety</p>
           <h2 id="fleet-title">Equipped for Camps, Sites and Remote Corridors</h2>
           <p>Our fleet of water trucks, trailers, vacuum trucks and hydrovac units supports residential, commercial and industrial work across Northern and Central BC, including remote camps and industrial sites.</p>
 
           <div class="fleet__cols">
             <div>
               <h3>Fleet capability</h3>
-              <ul class="ticks ticks--light">
+              <ul class="ticks">
                 <li>Potable water trucks &amp; trailers</li>
                 <li>Wastewater, septic &amp; vacuum trucks</li>
                 <li>Hydrovac / hydro-excavation units</li>
@@ -248,7 +247,7 @@
             </div>
             <div>
               <h3>Safety-first operations</h3>
-              <ul class="ticks ticks--light">
+              <ul class="ticks">
                 <li>Safe Work Procedures (SWP)</li>
                 <li>Job Hazard Analysis (JHA)</li>
                 <li>Field Level Hazard Assessment (FLHA)</li>
@@ -261,28 +260,28 @@
 
         <div class="fleet__gallery">
           <picture>
-            <source type="image/webp" srcset="/assets/images/fleet-trucks-trailers-yard.webp">
-            <img src="/assets/images/fleet-trucks-trailers-yard.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Tanker trucks and trailers lined up in a yard under a cloudy sky">
+            <source type="image/webp" srcset="assets/images/fleet-trucks-trailers-yard.webp">
+            <img src="assets/images/fleet-trucks-trailers-yard.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Tanker trucks and trailers lined up in a yard under a cloudy sky">
           </picture>
           <picture>
-            <source type="image/webp" srcset="/assets/images/hydrovac-unit-side.webp">
-            <img src="/assets/images/hydrovac-unit-side.jpg" width="1600" height="736" loading="lazy" decoding="async" alt="Blue and white hydrovac unit viewed from the side">
+            <source type="image/webp" srcset="assets/images/hydrovac-unit-side.webp">
+            <img src="assets/images/hydrovac-unit-side.jpg" width="1600" height="736" loading="lazy" decoding="async" alt="Blue and white hydrovac unit viewed from the side">
           </picture>
           <picture>
-            <source type="image/webp" srcset="/assets/images/water-truck-trailer-yard.webp">
-            <img src="/assets/images/water-truck-trailer-yard.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Water truck with trailer marked potable water only">
+            <source type="image/webp" srcset="assets/images/water-truck-trailer-yard.webp">
+            <img src="assets/images/water-truck-trailer-yard.jpg" width="1280" height="960" loading="lazy" decoding="async" alt="Water truck with trailer marked potable water only">
           </picture>
         </div>
       </div>
     </section>
 
     <!-- Service Area -->
-    <section class="section section--alt" id="service-area" aria-labelledby="area-title">
+    <section class="section" id="service-area" aria-labelledby="area-title">
       <div class="container area">
         <div class="area__media">
           <picture>
-            <source type="image/webp" srcset="/assets/images/northern-bc-town-mountains.webp">
-            <img src="/assets/images/northern-bc-town-mountains.jpg" width="960" height="640" loading="lazy" decoding="async" alt="Northern British Columbia town with snow-covered mountains behind it">
+            <source type="image/webp" srcset="assets/images/northern-bc-town-mountains.webp">
+            <img src="assets/images/northern-bc-town-mountains.jpg" width="960" height="640" loading="lazy" decoding="async" alt="Northern British Columbia town with snow-covered mountains behind it">
           </picture>
         </div>
         <div class="area__copy">
@@ -316,18 +315,18 @@
         </div>
         <div class="about__media">
           <picture>
-            <source type="image/webp" srcset="/assets/images/tanker-truck-night-lights.webp">
-            <img src="/assets/images/tanker-truck-night-lights.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Tanker truck lit up at night">
+            <source type="image/webp" srcset="assets/images/tanker-truck-night-lights.webp">
+            <img src="assets/images/tanker-truck-night-lights.jpg" width="1600" height="1200" loading="lazy" decoding="async" alt="Tanker truck lit up at night">
           </picture>
         </div>
       </div>
     </section>
 
     <!-- Quote / Contact -->
-    <section class="section section--dark quote" id="contact" aria-labelledby="contact-title">
+    <section class="section section--alt quote" id="contact" aria-labelledby="contact-title">
       <div class="container quote__grid">
         <div class="quote__info">
-          <p class="eyebrow eyebrow--light">Get a quote today</p>
+          <p class="eyebrow">Get a quote today</p>
           <h2 id="contact-title">Request a Quote</h2>
           <p>Tell us what you need help with and where the job is. To hear more about our vacuum truck, water truck and other services in the Vanderhoof &ndash; Smithers &ndash; Dease Lake area, please call us.</p>
 
@@ -345,7 +344,7 @@
               <span>Vanderhoof to Dease Lake &amp; Prince George, BC</span>
             </li>
           </ul>
-          <a class="btn btn--ghost" href="tel:+12506991847">Call Now</a>
+          <a class="btn btn--outline" href="tel:+12506991847">Call Now</a>
         </div>
 
         <!--
@@ -453,6 +452,6 @@
     </div>
   </footer>
 
-  <script src="/assets/js/main.js" defer></script>
+  <script src="assets/js/main.js" defer></script>
 </body>
 </html>
