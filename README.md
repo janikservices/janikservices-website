@@ -12,7 +12,7 @@ janik-website/
 ├── _headers                Cache & security headers (Cloudflare Pages)
 ├── vercel.json             Clean URLs & headers (Vercel)
 └── assets/
-    ├── favicon.svg, favicon-32.png, apple-touch-icon.png
+    ├── favicon-32.png, apple-touch-icon.png   (yellow smiley face)
     ├── css/styles.css
     ├── js/main.js          Mobile nav, active-section highlight, quote form handling
     ├── fonts/              Self-hosted Inter + Barlow Condensed (SIL Open Font License)
@@ -83,7 +83,7 @@ A hidden honeypot field (`_gotcha`) is included to discourage bots.
 - Contact details, services and service areas come from the current janikservices.ca (phone 1-250-699-1847, email Janikservices@gmail.com; Vanderhoof, Fraser Lake, Fort St. James, Burns Lake, Houston, Smithers, Dease Lake, Prince George).
 - The potable truck-and-trailer capacity (24–28 m³) and the safety program terms (Safe Work Procedures, JHA, FLHA) come from the business owner, not the old website.
 - Photos of trucks that carry older company lettering were intentionally left out and removed from `assets/images/`.
-- The current janikservices.ca favicon is a smiley face, so this site uses a simple "JS" monogram instead.
+- The logo in the header and footer, and the favicon, is the yellow smiley face from the Janik Services quote templates (assets/images/janik-logo-smiley.png / .webp, transparent background).
 
 ## Brand colours
 
