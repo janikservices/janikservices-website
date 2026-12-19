@@ -375,17 +375,15 @@
 
         <!--
           QUOTE FORM WIRING
-          Default: no backend. assets/js/main.js validates the fields and opens the
-          visitor's email app with a pre-filled message to Janikservices@gmail.com (mailto fallback).
-          To use a form backend instead (e.g. Formspree), set:
-            action="https://formspree.io/f/YOUR_FORM_ID"  method="POST"  data-endpoint="formspree"
-          Until a Formspree form ID exists the form stays on mailto. To go live, change the <form> tag to
-            action="https://formspree.io/f/<FORM_ID>" method="POST" data-endpoint="formspree"
-          (successful posts then fire the generate_lead conversion event; see assets/js/tracking.js).
+          Wired to Formspree (xoewngzp, delivers to Janikservices@gmail.com). assets/js/main.js validates
+          the fields and POSTs the form with fetch() + Accept: application/json; no mailto fallback runs.
+          Successful posts fire the generate_lead event and the Google Ads "Quote Form Submit" conversion
+          (see assets/js/tracking.js). To fall back to mailto, set:
+            action="mailto:Janikservices@gmail.com" method="post" enctype="text/plain" data-endpoint="mailto"
           A Cloudflare Pages Function / Worker endpoint works the same way with data-endpoint="ajax".
           See README.md.
         -->
-        <form class="form" id="quote" action="mailto:Janikservices@gmail.com" method="post" enctype="text/plain" data-endpoint="mailto" novalidate>
+        <form class="form" id="quote" action="https://formspree.io/f/xoewngzp" method="POST" data-endpoint="formspree" novalidate>
           <h3 class="form__title">Get a Free Quote</h3>
           <div class="form__row">
             <div class="field">
@@ -507,6 +505,7 @@
     </div>
   </div>
 
+  <script src="assets/js/tracking.js" defer></script>
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/septic-popup.js" defer></script>
 </body>
