@@ -14,11 +14,11 @@
 
   var CONFIG = {
     gaMeasurementId: "",   // e.g. "G-XXXXXXXXXX"   <-- NEEDED
-    adsId: "",             // e.g. "AW-XXXXXXXXXX"  <-- NEEDED
+    adsId: "AW-944557950", // Google Ads account tag
     adsLabels: {
-      call_industrial: "", // Click-to-call 1-250-699-1847
-      call_septic: "",     // Click-to-call 1-250-567-0920
-      quote_submit: "",    // Quote form submitted successfully
+      call_industrial: "iGVkCNbYndAdEP6es8ID", // Click-to-call 1-250-699-1847
+      call_septic: "4ITFCNnYndAdEP6es8ID",     // Click-to-call 1-250-567-0920
+      quote_submit: "qQNaCNzYndAdEP6es8ID",    // Quote form submitted successfully
       septic_email: ""     // Tap on an "Email About Septic Pumping" button (optional)
     }
   };
