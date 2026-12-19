@@ -32,7 +32,7 @@
   <link rel="preload" href="assets/fonts/barlow-condensed-bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" as="image" type="image/webp" href="assets/images/hero-tanker-1800.webp" imagesrcset="assets/images/hero-tanker-1000.webp 1000w, assets/images/hero-tanker-1800.webp 1800w" imagesizes="100vw">
-  <link rel="stylesheet" href="assets/css/styles.css?v=3">
+  <link rel="stylesheet" href="assets/css/styles.css?v=4">
 
   <script type="application/ld+json">
   {
@@ -42,6 +42,10 @@
     "url": "https://www.janikservices.ca/",
     "telephone": "+1-250-699-1847",
     "email": "Janikservices@gmail.com",
+    "contactPoint": [
+      { "@type": "ContactPoint", "contactType": "Industrial & main dispatch", "telephone": "+1-250-699-1847", "areaServed": "CA-BC" },
+      { "@type": "ContactPoint", "contactType": "Residential septic dispatch (Vanderhoof & area)", "telephone": "+1-250-567-0920", "areaServed": "CA-BC" }
+    ],
     "image": "https://www.janikservices.ca/assets/images/og-janik-services.jpg",
     "description": "Family-owned hydro-excavation, potable and non-potable water hauling, waste water and vacuum truck services, septic pumping, portable toilet rentals and steam truck services in Northern and Central BC.",
     "areaServed": ["Vanderhoof", "Fraser Lake", "Fort St. James", "Burns Lake", "Houston", "Smithers", "Dease Lake", "Prince George"],
@@ -198,6 +202,10 @@
             <div class="card__body">
               <h3>Residential Septic Pumping</h3>
               <p>Essential for preventing septic system failures and maintaining a healthy environment.</p>
+              <p class="card__dispatch">
+                <span class="card__dispatch-label">Residential Septic Dispatch (Vanderhoof &amp; Area)</span>
+                <a class="card__dispatch-phone" href="tel:+12505670920" aria-label="Call Residential Septic Dispatch at 1-250-567-0920">1-250-567-0920</a>
+              </p>
             </div>
           </article>
 
@@ -331,8 +339,12 @@
 
           <ul class="contact-list">
             <li>
-              <span class="contact-list__label">Phone</span>
+              <span class="contact-list__label">Industrial &amp; Main Dispatch</span>
               <a href="tel:+12506991847">1-250-699-1847</a>
+            </li>
+            <li>
+              <span class="contact-list__label">Residential Septic Dispatch (Vanderhoof &amp; Area)</span>
+              <a href="tel:+12505670920">1-250-567-0920</a>
             </li>
             <li>
               <span class="contact-list__label">Email</span>
@@ -405,7 +417,7 @@
           </div>
           <button class="btn btn--primary btn--lg btn--block" type="submit">Send Quote Request</button>
           <p class="form__status" id="form-status" role="status" aria-live="polite"></p>
-          <p class="form__fine">Prefer to talk? Call <a href="tel:+12506991847">1-250-699-1847</a> or email <a href="mailto:Janikservices@gmail.com">Janikservices@gmail.com</a>.</p>
+          <p class="form__fine">Prefer to talk? Call <a class="nowrap" href="tel:+12506991847">1-250-699-1847</a> (industrial &amp; main) or <a class="nowrap" href="tel:+12505670920">1-250-567-0920</a> (residential septic), or email <a href="mailto:Janikservices@gmail.com">Janikservices@gmail.com</a>.</p>
         </form>
       </div>
     </section>
@@ -426,7 +438,8 @@
       <div>
         <h2 class="site-footer__heading">Contact</h2>
         <ul class="site-footer__list">
-          <li><a href="tel:+12506991847">1-250-699-1847</a></li>
+          <li class="site-footer__phone"><span class="site-footer__phone-label">Industrial &amp; Main Dispatch</span><a href="tel:+12506991847">1-250-699-1847</a></li>
+          <li class="site-footer__phone"><span class="site-footer__phone-label">Residential Septic Dispatch (Vanderhoof &amp; Area)</span><a href="tel:+12505670920">1-250-567-0920</a></li>
           <li><a href="mailto:Janikservices@gmail.com">Janikservices@gmail.com</a></li>
           <li><a href="#quote">Get a Free Quote</a></li>
         </ul>
