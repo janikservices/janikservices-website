@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+node_modules/
+.vercel/
+.wrangler/
+preview-*.png
+
+preview-desktop.png
+preview-mobile.png
