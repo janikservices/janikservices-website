@@ -80,9 +80,9 @@ A hidden honeypot field (`_gotcha`) is included to discourage bots.
 
 ## Tracking (assets/js/tracking.js)
 
-Inactive until IDs are filled in at the top of \`assets/js/tracking.js\` (\`CONFIG\`): GA4 \`gaMeasurementId\` (G-…), Google Ads \`adsId\` (AW-…) and optional per-conversion \`adsLabels\`. Load any page with \`?jtdebug=1\` to see events in the browser console.
+Inactive until IDs are filled in at the top of `assets/js/tracking.js` (`CONFIG`): GA4 `gaMeasurementId` (G-…), Google Ads `adsId` (AW-…) and optional per-conversion `adsLabels`. Load any page with `?jtdebug=1` to see events in the browser console.
 
-Events sent: \`click_to_call\` (params \`phone_line\` = industrial | septic, \`link_location\`), \`generate_lead\` (quote form accepted by the form backend), \`quote_form_mailto_open\` (mailto fallback only, not a conversion), \`septic_popup_view\`, \`septic_popup_yes\`, \`septic_popup_no\`, \`septic_popup_dismiss\`, \`septic_popup_form_click\`. Septic popup call taps are \`click_to_call\` with \`link_location: septic_popup\`.
+Events sent: `click_to_call` (params `phone_line` = industrial | septic, `link_location`), `generate_lead` (quote form accepted by the form backend), `quote_form_mailto_open` (mailto fallback only, not a conversion), `septic_popup_view`, `septic_popup_yes`, `septic_popup_no`, `septic_popup_dismiss`, `septic_popup_form_click`, `septic_email_click` (taps on the "Email About Septic Pumping" mailto buttons in the Residential Septic card and popup; optional Ads label `septic_email`), `click_to_email` (other mailto links). Septic popup call taps are `click_to_call` with `link_location: septic_popup`.
 
 ## Content notes
 

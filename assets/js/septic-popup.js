@@ -64,6 +64,12 @@
     if (call) call.focus({ preventScroll: true });
   });
 
+  var mailto = document.getElementById("septic-mailto");
+  if (mailto) mailto.addEventListener("click", function () {
+    // let the mailto: link open the visitor's email app, then tidy the popup away
+    window.setTimeout(function () { close(); }, 150);
+  });
+
   document.getElementById("septic-email").addEventListener("click", function (e) {
     e.preventDefault();
     track("septic_popup_form_click");

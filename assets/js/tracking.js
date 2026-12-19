@@ -7,7 +7,7 @@
  *   gaMeasurementId  GA4 web data stream Measurement ID, looks like  G-XXXXXXXXXX
  *   adsId            Google Ads tag/conversion ID,        looks like  AW-XXXXXXXXXX
  *   adsLabels        per-conversion label (the part after the slash in  AW-XXXXXXXXXX/LABEL)
- *                    call_industrial / call_septic / quote_submit  (all optional)
+ *                    call_industrial / call_septic / quote_submit / septic_email  (all optional)
  */
 (function () {
   "use strict";
@@ -18,7 +18,8 @@
     adsLabels: {
       call_industrial: "", // Click-to-call 1-250-699-1847
       call_septic: "",     // Click-to-call 1-250-567-0920
-      quote_submit: ""     // Quote form submitted successfully
+      quote_submit: "",    // Quote form submitted successfully
+      septic_email: ""     // Tap on an "Email About Septic Pumping" button (optional)
     }
   };
 
@@ -64,6 +65,17 @@
     if (el.closest(".card")) return "service_card";
     return "page";
   }
+
+  // Email taps: mailto: links marked data-track-topic="septic" fire septic_email_click
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest("a[href^='mailto:']");
+    if (!a) return;
+    var septic = a.getAttribute("data-track-topic") === "septic" || /septic/i.test(decodeURIComponent(a.getAttribute("href") || ""));
+    window.janikTrack(septic ? "septic_email_click" : "click_to_email", {
+      email_topic: septic ? "septic" : "general",
+      link_location: where(a)
+    }, septic ? "septic_email" : undefined);
+  }, true);
 
   // Click-to-call on every tel: link (works for links added later too)
   document.addEventListener("click", function (e) {
