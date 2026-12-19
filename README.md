@@ -1,4 +1,4 @@
-# Janik Services Ltd. — janikservices.ca
+# Janik Services Ltd. — janikservices.com
 
 Static marketing website for **Janik Services Ltd.** Pure HTML, CSS and vanilla JavaScript. There is **no build step**: the repository root is the website.
 
@@ -6,7 +6,7 @@ Static marketing website for **Janik Services Ltd.** Pure HTML, CSS and vanilla 
 janik-website/
 ├── index.html              Single-page site: Hero, Services, Fleet & Safety, Service Area, About, Quote/Contact
 ├── 404.html                Not-found page
-├── robots.txt
+├── robots.txt              Points to https://janikservices.com/sitemap.xml
 ├── sitemap.xml
 ├── favicon.ico
 ├── _headers                Cache & security headers (Cloudflare Pages)
@@ -78,9 +78,15 @@ To send submissions straight to an inbox instead:
 
 A hidden honeypot field (`_gotcha`) is included to discourage bots.
 
+## Tracking (assets/js/tracking.js)
+
+Inactive until IDs are filled in at the top of \`assets/js/tracking.js\` (\`CONFIG\`): GA4 \`gaMeasurementId\` (G-…), Google Ads \`adsId\` (AW-…) and optional per-conversion \`adsLabels\`. Load any page with \`?jtdebug=1\` to see events in the browser console.
+
+Events sent: \`click_to_call\` (params \`phone_line\` = industrial | septic, \`link_location\`), \`generate_lead\` (quote form accepted by the form backend), \`quote_form_mailto_open\` (mailto fallback only, not a conversion), \`septic_popup_view\`, \`septic_popup_yes\`, \`septic_popup_no\`, \`septic_popup_dismiss\`, \`septic_popup_form_click\`. Septic popup call taps are \`click_to_call\` with \`link_location: septic_popup\`.
+
 ## Content notes
 
-- Contact details, services and service areas come from the current janikservices.ca (phone 1-250-699-1847, email Janikservices@gmail.com; Vanderhoof, Fraser Lake, Fort St. James, Burns Lake, Houston, Smithers, Dease Lake, Prince George).
+- Contact details, services and service areas come from the previous Wix site janikservices.ca (phone 1-250-699-1847, email Janikservices@gmail.com; Vanderhoof, Fraser Lake, Fort St. James, Burns Lake, Houston, Smithers, Dease Lake, Prince George).
 - The potable truck-and-trailer capacity (24–28 m³) and the safety program terms (Safe Work Procedures, JHA, FLHA) come from the business owner, not the old website.
 - Photos of trucks that carry older company lettering were intentionally left out and removed from `assets/images/`.
 - The logo in the header and footer, and the favicon, is the yellow smiley face from the Janik Services quote templates (assets/images/janik-logo-smiley.png / .webp, transparent background).

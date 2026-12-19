@@ -55,6 +55,7 @@
   if (!form) return;
   var status = document.getElementById("form-status");
   var TO = "Janikservices@gmail.com";
+  function track(name, params, label) { if (window.janikTrack) window.janikTrack(name, params, label); }
 
   function setStatus(msg, ok) {
     status.textContent = msg;
@@ -118,6 +119,7 @@
         "What do you need help with?",
         d.details
       ].join("\n");
+      track("quote_form_mailto_open", { form_id: "quote", service: d.service || "" });
       window.location.href = "mailto:" + TO + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
       setStatus("Your email app should open with the request filled in. If it doesn't, email " + TO + " or call 1-250-699-1847.", true);
       return;
@@ -131,6 +133,7 @@
     fetch(form.action, opts)
       .then(function (r) {
         if (!r.ok) throw new Error("Request failed");
+        track("generate_lead", { form_id: "quote", lead_type: "quote_request", service: d.service || "", method: mode }, "quote_submit");
         form.reset();
         setStatus("Thanks! Your quote request was sent. We'll be in touch soon.", true);
       })

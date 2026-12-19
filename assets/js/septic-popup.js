@@ -11,6 +11,7 @@
   var step2 = document.getElementById("septic-step-2");
   var lastFocus = null;
 
+  function track(name, params) { if (window.janikTrack) window.janikTrack(name, params || {}); }
   function remember() { try { window.sessionStorage.setItem(KEY, "1"); } catch (e) {} }
 
   function open() {
@@ -20,6 +21,7 @@
     void modal.offsetWidth; // start the entrance transition
     modal.classList.add("is-open");
     card.focus({ preventScroll: true });
+    track("septic_popup_view");
   }
 
   function close(after) {
@@ -35,7 +37,7 @@
   }
 
   function onKey(e) {
-    if (e.key === "Escape") { close(); return; }
+    if (e.key === "Escape") { track("septic_popup_dismiss", { via: "escape" }); close(); return; }
     if (e.key !== "Tab") return;
     var f = Array.prototype.slice.call(modal.querySelectorAll("button, a[href]")).filter(function (el) {
       return el.offsetParent !== null;
@@ -47,10 +49,15 @@
   }
 
   modal.addEventListener("click", function (e) {
-    if (e.target.closest("[data-septic-close]")) close();
+    var closer = e.target.closest("[data-septic-close]");
+    if (!closer) return;
+    if (closer.tagName === "BUTTON" && closer.closest("#septic-step-1") && !closer.classList.contains("septic-modal__x")) track("septic_popup_no");
+    else track("septic_popup_dismiss", { via: closer.classList.contains("septic-modal__backdrop") ? "backdrop" : closer.classList.contains("septic-modal__x") ? "x" : "back" });
+    close();
   });
 
   document.getElementById("septic-yes").addEventListener("click", function () {
+    track("septic_popup_yes");
     step1.hidden = true;
     step2.hidden = false;
     var call = step2.querySelector("a[href^='tel:']");
@@ -59,6 +66,7 @@
 
   document.getElementById("septic-email").addEventListener("click", function (e) {
     e.preventDefault();
+    track("septic_popup_form_click");
     close(function () {
       var select = document.getElementById("service");
       if (select) {

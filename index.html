@@ -7,15 +7,15 @@
   <meta name="description" content="Family-owned Janik Services Ltd. provides hydro-excavation, potable &amp; non-potable water hauling, waste water &amp; vacuum truck services, septic pumping, portable toilets and steam truck services from Vanderhoof to Dease Lake, BC. Call 1-250-699-1847.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#b42c1a">
-  <link rel="canonical" href="https://www.janikservices.ca/">
+  <link rel="canonical" href="https://janikservices.com/">
 
   <!-- Open Graph / social -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Janik Services Ltd.">
   <meta property="og:title" content="Janik Services Ltd. | Hydrovac, Potable Water &amp; Wastewater Services">
   <meta property="og:description" content="Family-owned hydrovac, water truck and vacuum truck services across Northern &amp; Central BC, from Vanderhoof to Dease Lake.">
-  <meta property="og:url" content="https://www.janikservices.ca/">
-  <meta property="og:image" content="https://www.janikservices.ca/assets/images/og-janik-services.jpg">
+  <meta property="og:url" content="https://janikservices.com/">
+  <meta property="og:image" content="https://janikservices.com/assets/images/og-janik-services.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Janik Services Ltd. tanker truck and trailer">
@@ -23,7 +23,7 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Janik Services Ltd. | Hydrovac, Potable Water &amp; Wastewater Services">
   <meta name="twitter:description" content="Family-owned hydrovac, water truck and vacuum truck services across Northern &amp; Central BC.">
-  <meta name="twitter:image" content="https://www.janikservices.ca/assets/images/og-janik-services.jpg">
+  <meta name="twitter:image" content="https://janikservices.com/assets/images/og-janik-services.jpg">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="assets/favicon-32.png" type="image/png" sizes="32x32">
@@ -39,16 +39,16 @@
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     "name": "Janik Services Ltd.",
-    "url": "https://www.janikservices.ca/",
+    "url": "https://janikservices.com/",
     "telephone": "+1-250-699-1847",
     "email": "Janikservices@gmail.com",
     "contactPoint": [
       { "@type": "ContactPoint", "contactType": "Industrial & main dispatch", "telephone": "+1-250-699-1847", "areaServed": "CA-BC" },
       { "@type": "ContactPoint", "contactType": "Residential septic pumping", "telephone": "+1-250-567-0920", "areaServed": "CA-BC" }
     ],
-    "image": "https://www.janikservices.ca/assets/images/og-janik-services.jpg",
+    "image": "https://janikservices.com/assets/images/og-janik-services.jpg",
     "description": "Family-owned hydro-excavation, potable and non-potable water hauling, waste water and vacuum truck services, septic pumping, portable toilet rentals and steam truck services in Northern and Central BC.",
-    "areaServed": ["Vanderhoof", "Fraser Lake", "Fort St. James", "Burns Lake", "Houston", "Smithers", "Dease Lake", "Prince George"],
+    "areaServed": ["Vanderhoof", "Fraser Lake", "Fort Fraser", "Fort St. James", "Burns Lake", "Houston", "Smithers", "Dease Lake", "Prince George"],
     "address": { "@type": "PostalAddress", "addressRegion": "BC", "addressCountry": "CA" }
   }
   </script>
@@ -294,10 +294,11 @@
         <div class="area__copy">
           <p class="eyebrow">Where we operate</p>
           <h2 id="area-title">Northern &amp; Central BC Service Area</h2>
-          <p>Residential, commercial and industrial service areas vary. We serve communities and sites from Vanderhoof through Smithers and up to Dease Lake, along the Highway 16 and Highway 37 corridors, plus Prince George and area.</p>
+          <p>Residential, commercial and industrial service areas vary. We serve communities and sites from Vanderhoof, Fort Fraser and Fraser Lake through Smithers and up to Dease Lake, along the Highway 16 and Highway 37 corridors, plus Prince George and area.</p>
           <ul class="area__list">
             <li>Vanderhoof &amp; Area</li>
             <li>Fraser Lake &amp; Area</li>
+            <li>Fort Fraser &amp; Area</li>
             <li>Fort St. James &amp; Area</li>
             <li>Burns Lake &amp; Area</li>
             <li>Houston &amp; Area</li>
@@ -364,6 +365,9 @@
           visitor's email app with a pre-filled message to Janikservices@gmail.com (mailto fallback).
           To use a form backend instead (e.g. Formspree), set:
             action="https://formspree.io/f/YOUR_FORM_ID"  method="POST"  data-endpoint="formspree"
+          Until a Formspree form ID exists the form stays on mailto. To go live, change the <form> tag to
+            action="https://formspree.io/f/<FORM_ID>" method="POST" data-endpoint="formspree"
+          (successful posts then fire the generate_lead conversion event; see assets/js/tracking.js).
           A Cloudflare Pages Function / Worker endpoint works the same way with data-endpoint="ajax".
           See README.md.
         -->
@@ -449,6 +453,7 @@
         <ul class="site-footer__list site-footer__list--cols">
           <li>Vanderhoof</li>
           <li>Fraser Lake</li>
+          <li>Fort Fraser</li>
           <li>Fort St. James</li>
           <li>Burns Lake</li>
           <li>Houston</li>
