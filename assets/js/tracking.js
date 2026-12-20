@@ -55,6 +55,7 @@
   };
 
   function where(el) {
+    if (el.closest(".mobile-call-bar")) return "sticky_call_bar";
     if (el.closest(".septic-modal")) return "septic_popup";
     if (el.closest(".topbar")) return "topbar";
     if (el.closest(".site-header")) return "header";
