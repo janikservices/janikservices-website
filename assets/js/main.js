@@ -36,7 +36,9 @@
   if ("IntersectionObserver" in window && links.length) {
     var map = {};
     links.forEach(function (l) {
-      var sec = document.querySelector(l.getAttribute("href"));
+      var href = l.getAttribute("href") || "";
+      if (href.charAt(0) !== "#" || href.length < 2) return;
+      var sec = document.querySelector(href);
       if (sec) map[sec.id] = l;
     });
     var io = new IntersectionObserver(function (entries) {
