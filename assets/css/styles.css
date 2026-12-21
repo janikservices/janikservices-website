@@ -203,6 +203,25 @@ ul { margin: 0; padding: 0; }
 .site-footer__bottom { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid #333333; font-size: 0.88rem; color: #a3a3a3; }
 
 /* Responsive */
+/* Employee Portal nav item & responsive header fit */
+.brand { flex-shrink: 0; }
+.nav__list a { white-space: nowrap; }
+.nav__cta { white-space: nowrap; flex-shrink: 0; }
+.nav__item--portal { border-left: 1px solid var(--line-strong); padding-left: 1.1rem; }
+.nav__list a.nav__portal { color: var(--gray-600); }
+.nav__list a.nav__portal:hover { color: var(--red); }
+
+@media (max-width: 1180px) {
+  .site-header__inner { gap: 1rem; }
+  .brand__name { font-size: 1.35rem; }
+  .brand__mark { width: 42px; height: 42px; }
+  .nav { gap: 1rem; }
+  .nav__list { gap: 0.95rem; }
+  .nav__list a { font-size: 0.88rem; }
+  .nav__item--portal { padding-left: 0.85rem; }
+  .nav__cta { padding: 0.65rem 1rem; font-size: 0.9rem; }
+}
+
 @media (max-width: 1024px) {
   .nav__list { gap: 1rem; }
   .cards { grid-template-columns: repeat(2, 1fr); }
@@ -210,6 +229,17 @@ ul { margin: 0; padding: 0; }
   .trust__item:nth-child(3) { border-left: 0; padding-left: 0; }
   .trust__item { border-bottom: 1px solid var(--line); }
   .trust__item:nth-child(n+3) { border-bottom: 0; }
+}
+
+@media (max-width: 960px) {
+  .nav-toggle { display: block; }
+  .header-phone { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--red); text-decoration: none; font-weight: 700; font-size: 0.95rem; }
+  .nav { position: absolute; left: 0; right: 0; top: 100%; background: var(--white); flex-direction: column; align-items: stretch; gap: 0.5rem; padding: 0.75rem 1.25rem 1.25rem; border-bottom: 1px solid var(--line); box-shadow: 0 16px 30px rgba(23,23,23,0.12); display: none; }
+  .nav.is-open { display: flex; }
+  .nav__list { flex-direction: column; gap: 0; }
+  .nav__list a { display: block; padding: 0.85rem 0; border-bottom: 1px solid var(--line); font-size: 1.05rem; }
+  .nav__item--portal { border-left: 0; padding-left: 0; }
+  .nav__cta { margin-top: 0.75rem; }
 }
 
 @media (max-width: 900px) {
