@@ -17,13 +17,13 @@
     adsId: "AW-944557950", // Google Ads account tag
     adsLabels: {
       call_industrial: "iGVkCNbYndAdEP6es8ID", // Click-to-call 1-250-699-1847
-      call_septic: "4ITFCNnYndAdEP6es8ID",     // Click-to-call 1-250-567-0920
+      call_septic: "4ITFCNnYndAdEP6es8ID",     // Click-to-call 1-250-567-9604
       quote_submit: "qQNaCNzYndAdEP6es8ID",    // Quote form submitted successfully
       septic_email: ""     // Tap on an "Email About Septic Pumping" button (optional)
     }
   };
 
-  var PHONES = { "12506991847": "industrial", "12505670920": "septic" };
+  var PHONES = { "12506991847": "industrial", "12505679604": "septic" };
   var debug = /[?&]jtdebug=1/.test(window.location.search);
   var enabled = !!(CONFIG.gaMeasurementId || CONFIG.adsId);
 
