@@ -32,7 +32,7 @@
   <link rel="preload" href="assets/fonts/barlow-condensed-bold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" as="image" type="image/webp" href="assets/images/hero-tanker-1800.webp" imagesrcset="assets/images/hero-tanker-1000.webp 1000w, assets/images/hero-tanker-1800.webp 1800w" imagesizes="100vw">
-  <link rel="stylesheet" href="assets/css/styles.css?v=8">
+  <link rel="stylesheet" href="assets/css/styles.css?v=9">
 
   <script type="application/ld+json">
   {
@@ -222,7 +222,7 @@
                 <span class="card__dispatch-label">Residential Septic Pumping</span>
                 <a class="card__dispatch-phone" href="tel:+12505670920" aria-label="Call Residential Septic Pumping at 1-250-567-0920">1-250-567-0920</a>
               </p>
-              <a class="btn btn--outline btn--block septic-email-btn" href="mailto:Janikservices@gmail.com?subject=Septic%20Pump-Out%20Request&amp;body=Hi%20Janik%20Services%2C%0D%0A%0D%0AI%27d%20like%20to%20get%20my%20septic%20tank%20pumped%20out.%0D%0A%0D%0AName%3A%20%0D%0APhone%3A%20%0D%0AAddress%20%2F%20town%3A%20%0D%0APreferred%20timing%3A%20%0D%0AAnything%20else%20we%20should%20know%3A%20%0D%0A" data-track-topic="septic" aria-label="Email Janik Services about septic pumping">Email About Septic Pumping</a>
+              <a class="btn btn--outline btn--block septic-quote-btn" href="#quote" data-preselect-service="Residential Septic Pumping" aria-label="Request a residential septic pumping quote">Request Septic Quote</a>
               <a class="card__link" href="/septic-pumping-vanderhoof/">Residential Septic Pumping &rarr;</a>
             </div>
           </article>
@@ -392,7 +392,7 @@
 
         <!--
           QUOTE FORM WIRING
-          Wired to Formspree (xoewngzp, delivers to Janikservices@gmail.com). assets/js/main.js validates
+          Wired to Formspree (xoewngzp, delivers to Janikservices@gmail.com). assets/js/main.js?v=2 validates
           the fields and POSTs the form with fetch() + Accept: application/json; no mailto fallback runs.
           Successful posts fire the generate_lead event and the Google Ads "Quote Form Submit" conversion
           (see assets/js/tracking.js). To fall back to mailto, set:
@@ -534,6 +534,6 @@
   </div>
 
   <script src="assets/js/tracking.js" defer></script>
-  <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/main.js?v=2" defer></script>
 </body>
 </html>

@@ -52,6 +52,15 @@
     Object.keys(map).forEach(function (id) { io.observe(document.getElementById(id)); });
   }
 
+  
+  // Pre-select service in quote form when a card CTA links to #quote
+  document.addEventListener("click", function (e) {
+    var btn = e.target.closest && e.target.closest("[data-preselect-service]");
+    if (!btn) return;
+    var sel = document.getElementById("service");
+    if (sel) sel.value = btn.getAttribute("data-preselect-service") || "";
+  });
+
   // Quote form
   var form = document.getElementById("quote");
   if (!form) return;
