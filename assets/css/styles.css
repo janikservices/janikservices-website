@@ -305,3 +305,17 @@ ul { margin: 0; padding: 0; }
   .mobile-call-bar__btn svg { display: none; }
   .mobile-call-bar__num { font-size: 0.95rem; }
 }
+
+/* Google review callout (between Quote/Contact and footer) */
+.review-cta { background: var(--white); border-top: 1px solid var(--line); padding: clamp(2.25rem, 4vw, 3.25rem) 0; }
+.review-cta__inner { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem 2.5rem; padding: clamp(1.4rem, 3vw, 2rem) clamp(1.25rem, 3vw, 2.25rem); background: var(--red-tint); border: 1px solid #f0d9d4; border-left: 4px solid var(--red); border-radius: var(--radius); }
+.review-cta__copy { min-width: 0; }
+.review-cta__stars { margin: 0 0 0.35rem; color: #e8a317; font-size: 1.35rem; line-height: 1; letter-spacing: 0.12em; }
+.review-cta__title { font-size: clamp(1.6rem, 2.6vw, 2.1rem); margin: 0 0 0.35rem; }
+.review-cta__text { margin: 0; color: var(--muted); font-size: 1rem; max-width: 40rem; }
+.review-cta__btn { flex: 0 0 auto; background: var(--white); white-space: nowrap; scroll-margin-bottom: 120px; }
+@media (max-width: 768px) {
+  html { scroll-padding-bottom: calc(84px + env(safe-area-inset-bottom, 0px)); }
+  .review-cta__inner { flex-direction: column; align-items: stretch; text-align: center; }
+  .review-cta__btn { width: 100%; min-height: 52px; }
+}
