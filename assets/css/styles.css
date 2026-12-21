@@ -321,11 +321,14 @@ ul { margin: 0; padding: 0; }
 }
 
 /* ---- Dedicated SEO service pages & internal links ---- */
+.card { position: relative; cursor: pointer; }
 .card__body { display: flex; flex-direction: column; flex: 1 1 auto; }
-.card__title-link { text-decoration: none; color: inherit; }
-.card__title-link:hover { color: var(--red); }
+.card__title-link { position: relative; z-index: 2; text-decoration: none; color: inherit; transition: color .18s; }
+.card__title-link:hover, .card:hover .card__title-link { color: var(--red); }
 .card__link { margin-top: auto; padding-top: 1rem; display: inline-flex; align-items: center; gap: 0.35rem; font-family: var(--display); font-size: 1.05rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--red); text-decoration: none; }
-.card__link:hover { color: var(--red-dark); text-decoration: underline; text-underline-offset: 3px; }
+.card__link::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+.card__link:hover, .card:hover .card__link { color: var(--red-dark); text-decoration: underline; text-underline-offset: 3px; }
+.card__dispatch-phone, .septic-email-btn, .card-btn { position: relative; z-index: 2; }
 
 /* 4-column footer */
 .site-footer__grid--4 { grid-template-columns: 1.25fr 1.15fr 1fr 1.1fr; }
