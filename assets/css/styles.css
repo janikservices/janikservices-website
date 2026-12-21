@@ -395,3 +395,24 @@ ul { margin: 0; padding: 0; }
 @media (max-width: 640px) {
   .related-grid { grid-template-columns: 1fr; }
 }
+
+/* Service-page hero: show each page's own photo (overrides homepage hero background) */
+.hero.hero--sub { background-image: none; background-color: var(--charcoal); }
+.hero--sub .hero__bg { display: block; position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; }
+.hero--sub .hero__bg picture { display: block; width: 100%; height: 100%; }
+.hero--sub .hero__bg img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 45%; }
+.hero.hero--sub::before { z-index: 1; background: linear-gradient(90deg, rgba(20,20,20,0.94) 0%, rgba(20,20,20,0.88) 36%, rgba(20,20,20,0.30) 50%, rgba(20,20,20,0) 62%); }
+.hero--sub .hero__inner { min-height: clamp(480px, 64vh, 620px); }
+.hero--sub .hero__bg { left: 40%; width: 60%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16%); mask-image: linear-gradient(90deg, transparent 0, #000 16%); }
+.hero--sub .hero__bg img { object-position: 30% 50%; }
+@media (max-width: 768px) {
+  .hero--sub .hero__bg { position: relative; left: 0; width: 100%; height: auto; aspect-ratio: 16 / 9; -webkit-mask-image: none; mask-image: none; }
+  .hero.hero--sub::before { display: none; }
+  .hero--sub .hero__inner { min-height: 0; }
+}
+
+/* Service-page body photos: full truck always visible */
+.service-detail__media img { aspect-ratio: 16 / 9; object-fit: cover; object-position: center; }
+.service-detail__media img.media--3x2 { aspect-ratio: 3 / 2; }
+.area--solo { grid-template-columns: 1fr; max-width: 860px; }
+
