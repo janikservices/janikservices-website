@@ -456,14 +456,6 @@ ul { margin: 0; padding: 0; }
 .fleet__gallery picture:first-child img { aspect-ratio: 4 / 3; object-fit: contain; height: auto; }
 .area__media img { aspect-ratio: 3 / 2; object-fit: contain; height: auto; }
 
-/* Phone homepage hero: show the tanker instead of a darkened crop */
-@media (max-width: 768px) {
-  .hero:not(.hero--sub) { background-image: none; background-color: var(--charcoal); }
-  .hero:not(.hero--sub)::before { display: none; }
-  .hero:not(.hero--sub) .hero__bg { display: block; position: relative; width: 100%; }
-  .hero:not(.hero--sub) .hero__bg img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; }
-}
-
 /* Keep the phone call bar, but leave room so content can scroll clear of it */
 @media (max-width: 768px) {
   body { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
