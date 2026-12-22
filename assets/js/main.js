@@ -112,6 +112,7 @@
     if (hp && hp.value) return; // bot
     if (!validate()) {
       setStatus("Please fill in your name, phone and the address / site location.", false);
+      if (status) status.scrollIntoView({ block: "center", behavior: "smooth" });
       return;
     }
     var d = collect();
