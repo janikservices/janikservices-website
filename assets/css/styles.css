@@ -160,6 +160,8 @@ ul { margin: 0; padding: 0; }
 .area__list { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 0; margin: 1.75rem 0; border-top: 1px solid var(--line); }
 .area__list li { padding: 0.8rem 0.25rem 0.8rem 1.6rem; border-bottom: 1px solid var(--line); font-weight: 600; color: var(--charcoal); position: relative; }
 .area__list li::before { content: ""; position: absolute; left: 0.2rem; top: 50%; width: 8px; height: 8px; margin-top: -4px; background: var(--red); border-radius: 50%; }
+.area__list a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.area__list a:hover { color: var(--red); }
 .area__note { font-size: 0.95rem; }
 .area__sub { font-size: 1.15rem; margin: 1.5rem 0 0.5rem; color: var(--charcoal); }
 
