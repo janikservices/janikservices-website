@@ -440,18 +440,37 @@ ul { margin: 0; padding: 0; }
 .hero--sub .hero__bg { left: 40%; width: 60%; -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 16%); mask-image: linear-gradient(90deg, transparent 0, #000 16%); }
 .hero--sub .hero__bg img { object-position: 30% 50%; }
 @media (max-width: 768px) {
-  .hero--sub .hero__bg { position: relative; left: 0; width: 100%; height: auto; aspect-ratio: 16 / 9; -webkit-mask-image: none; mask-image: none; }
+  .hero--sub .hero__bg { position: relative; left: 0; width: 100%; height: auto; aspect-ratio: auto; -webkit-mask-image: none; mask-image: none; }
+  .hero--sub .hero__bg img { width: 100%; height: auto; object-fit: contain; object-position: center; }
   .hero.hero--sub::before { display: none; }
   .hero--sub .hero__inner { min-height: 0; }
 }
 
 /* Service-page body photos: full truck always visible */
-.service-detail__media img { aspect-ratio: 16 / 9; object-fit: cover; object-position: center; }
-.service-detail__media img.media--3x2 { aspect-ratio: 3 / 2; }
+.service-detail__media img { aspect-ratio: auto; object-fit: contain; object-position: center; height: auto; background: #f3f1ee; }
+.service-detail__media img.media--3x2 { aspect-ratio: auto; }
 .area--solo { grid-template-columns: 1fr; max-width: 860px; }
 
 /* Full-photo pass: stop homepage photos being cut off */
 .card img { aspect-ratio: auto; object-fit: contain; height: auto; background: #f3f1ee; }
 .fleet__gallery picture:first-child img { aspect-ratio: 4 / 3; object-fit: contain; height: auto; }
 .area__media img { aspect-ratio: 3 / 2; object-fit: contain; height: auto; }
+
+/* Phone homepage hero: show the tanker instead of a darkened crop */
+@media (max-width: 768px) {
+  .hero:not(.hero--sub) { background-image: none; background-color: var(--charcoal); }
+  .hero:not(.hero--sub)::before { display: none; }
+  .hero:not(.hero--sub) .hero__bg { display: block; position: relative; width: 100%; }
+  .hero:not(.hero--sub) .hero__bg img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: contain; object-position: center; }
+}
+
+/* Keep the phone call bar, but leave room so content can scroll clear of it */
+@media (max-width: 768px) {
+  body { padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px)); }
+  html { scroll-padding-bottom: calc(112px + env(safe-area-inset-bottom, 0px)); }
+  .form input, .form select, .form textarea, .form button, .form__status, .btn {
+    scroll-margin-bottom: calc(112px + env(safe-area-inset-bottom, 0px));
+  }
+  .site-footer a { display: inline-flex; align-items: center; min-height: 44px; }
+}
 
