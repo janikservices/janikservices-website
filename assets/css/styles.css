@@ -450,3 +450,8 @@ ul { margin: 0; padding: 0; }
 .service-detail__media img.media--3x2 { aspect-ratio: 3 / 2; }
 .area--solo { grid-template-columns: 1fr; max-width: 860px; }
 
+/* Full-photo pass: stop homepage photos being cut off */
+.card img { aspect-ratio: auto; object-fit: contain; height: auto; background: #f3f1ee; }
+.fleet__gallery picture:first-child img { aspect-ratio: 4 / 3; object-fit: contain; height: auto; }
+.area__media img { aspect-ratio: 3 / 2; object-fit: contain; height: auto; }
+
