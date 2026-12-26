@@ -1,13 +1,16 @@
-/* Janik Services Ltd. — analytics & Google Ads conversion helper
+/* Janik Services Ltd. — analytics & Google Ads / Microsoft Advertising conversion helper
  *
  * Nothing is sent until an ID below is filled in. Until then every call to
  * window.janikTrack() is a harmless no-op (add ?jtdebug=1 to the URL to see events in the console).
  *
- * TO ACTIVATE (all values come from Google Ads / GA4 — see README "Tracking"):
+ * TO ACTIVATE (Google Ads / GA4 / Microsoft Advertising — see README "Tracking"):
  *   gaMeasurementId  GA4 web data stream Measurement ID, looks like  G-XXXXXXXXXX
  *   adsId            Google Ads tag/conversion ID,        looks like  AW-XXXXXXXXXX
  *   adsLabels        per-conversion label (the part after the slash in  AW-XXXXXXXXXX/LABEL)
  *                    call_industrial / call_septic / quote_submit / septic_email  (all optional)
+ *   msUetId          Microsoft Advertising UET Tag ID,    looks like  343295239
+ *                    quote_form_submit  custom-event goal 93025124
+ *                    phone_call_click   custom-event goal 93025125
  */
 (function () {
   "use strict";
@@ -20,17 +23,19 @@
       call_septic: "4ITFCNnYndAdEP6es8ID",     // Click-to-call 1-250-567-9604
       quote_submit: "qQNaCNzYndAdEP6es8ID",    // Quote form submitted successfully
       septic_email: ""     // Tap on an "Email About Septic Pumping" button (optional)
-    }
+    },
+    msUetId: "343295239"   // Microsoft Advertising UET tag
   };
 
   var PHONES = { "12506991847": "industrial", "12505679604": "septic" };
   var debug = /[?&]jtdebug=1/.test(window.location.search);
-  var enabled = !!(CONFIG.gaMeasurementId || CONFIG.adsId);
+  var googleEnabled = !!(CONFIG.gaMeasurementId || CONFIG.adsId);
+  var enabled = !!(googleEnabled || CONFIG.msUetId);
 
   window.dataLayer = window.dataLayer || [];
   function gtag() { window.dataLayer.push(arguments); }
 
-  if (enabled) {
+  if (googleEnabled) {
     window.gtag = window.gtag || gtag;
     gtag("js", new Date());
     if (CONFIG.gaMeasurementId) gtag("config", CONFIG.gaMeasurementId);
@@ -39,6 +44,20 @@
     s.async = true;
     s.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(CONFIG.gaMeasurementId || CONFIG.adsId);
     document.head.appendChild(s);
+  }
+
+  if (CONFIG.msUetId) {
+    window.uetq = window.uetq || [];
+    var uet = document.createElement("script");
+    uet.async = true;
+    uet.src = "https://bat.bing.net/bat.js?ti=" + encodeURIComponent(CONFIG.msUetId);
+    uet.onload = function () {
+      var o = { ti: CONFIG.msUetId, enableAutoSpaTracking: true };
+      o.q = window.uetq;
+      window.uetq = new UET(o);
+      window.uetq.push("pageLoad");
+    };
+    document.head.appendChild(uet);
   }
 
   // window.janikTrack("event_name", { ...params }[, "adsLabelKey"])
@@ -51,6 +70,14 @@
     gtag("event", name, p);
     if (CONFIG.adsId && labelKey && CONFIG.adsLabels[labelKey]) {
       gtag("event", "conversion", { send_to: CONFIG.adsId + "/" + CONFIG.adsLabels[labelKey], transport_type: "beacon" });
+    }
+    if (CONFIG.msUetId && window.uetq) {
+      if (labelKey === "quote_submit") {
+        window.uetq.push("event", "quote_form_submit", { event_category: "lead", event_label: params.service || "quote" });
+      }
+      if (labelKey === "call_industrial" || labelKey === "call_septic") {
+        window.uetq.push("event", "phone_call_click", { event_category: "contact", event_label: params.phone_line || labelKey });
+      }
     }
   };
 
