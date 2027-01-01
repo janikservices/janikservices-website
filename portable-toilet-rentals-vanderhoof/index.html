@@ -30,9 +30,13 @@
   <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 
   <link rel="preload" href="/assets/fonts/barlow-condensed-bold.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="/assets/fonts/barlow-condensed-extrabold.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="/assets/fonts/inter-var.woff" as="font" type="font/woff" crossorigin>
-  <link rel="preload" as="image" type="image/webp" href="/assets/images/janik-portable-toilets-orange.webp">
+  <link rel="preload" as="image" type="image/webp" href="/assets/images/janik-portable-toilets-orange-800.webp" imagesrcset="/assets/images/janik-portable-toilets-orange-480.webp 480w, /assets/images/janik-portable-toilets-orange-800.webp 800w, /assets/images/janik-portable-toilets-orange-1280.webp 1280w" imagesizes="(max-width: 768px) 100vw, 60vw">
+  <link rel="preload" href="/assets/css/styles.css?v=15" as="style">
+  <link rel="preload" href="/assets/css/service-landing.css?v=1" as="style">
   <link rel="stylesheet" href="/assets/css/styles.css?v=15">
+  <link rel="stylesheet" href="/assets/css/service-landing.css?v=1">
 
   <script type="application/ld+json">
 {
@@ -168,7 +172,7 @@
 }
   </script>
 </head>
-<body>
+<body class="page-service-landing">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- Top bar -->
@@ -186,7 +190,7 @@
   <header class="site-header" id="top">
     <div class="container site-header__inner">
       <a class="brand" href="/" aria-label="Janik Services Ltd. home">
-        <img class="brand__mark" src="/assets/images/janik-logo-smiley.webp" width="624" height="624" alt="" aria-hidden="true" decoding="async">
+        <img class="brand__mark" src="/assets/images/janik-logo-smiley-96.webp" width="96" height="96" alt="" aria-hidden="true" decoding="async">
         <span class="brand__text">
           <span class="brand__name">Janik Services Ltd.</span>
         </span>
@@ -200,7 +204,7 @@
           <li><a href="#contact">Contact</a></li>
           <li class="nav__item--portal"><a class="nav__portal" href="https://janik-portal-v2.janikservices.workers.dev" rel="noopener">Employee Back Office</a></li>
         </ul>
-        <a class="btn btn--primary nav__cta" href="#quote">Request a Quote</a>
+        <a class="btn btn--primary nav__cta" href="#quote-fast">Request a Quote</a>
       </nav>
       <a class="header-phone" href="tel:+12506991847" aria-label="Call Janik Services at 1-250-699-1847">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
@@ -228,22 +232,51 @@
     <section class="hero hero--sub" aria-labelledby="hero-title">
       <div class="hero__bg" aria-hidden="false">
         <picture>
-          <source type="image/webp" srcset="/assets/images/janik-portable-toilets-orange.webp">
-          <img src="/assets/images/janik-portable-toilets-orange.jpg" width="1600" height="1042" fetchpriority="high" decoding="async" alt="Bright orange portable toilets ready for job site or event rental">
+          <source type="image/webp" srcset="/assets/images/janik-portable-toilets-orange-480.webp 480w, /assets/images/janik-portable-toilets-orange-800.webp 800w, /assets/images/janik-portable-toilets-orange-1280.webp 1280w" sizes="(max-width: 768px) 100vw, 60vw">
+          <img src="/assets/images/janik-portable-toilets-orange-800.jpg" srcset="/assets/images/janik-portable-toilets-orange-480.jpg 480w, /assets/images/janik-portable-toilets-orange-800.jpg 800w, /assets/images/janik-portable-toilets-orange.jpg 1600w" sizes="(max-width: 768px) 100vw, 60vw" width="1600" height="1042" fetchpriority="high" decoding="async" alt="Bright orange portable toilets ready for job site or event rental">
         </picture>
       </div>
       <div class="container hero__inner">
         <div class="hero__copy">
           <p class="eyebrow">Job Sites · Industrial Camps · Local Events</p>
           <h1 id="hero-title">Portable Toilet Rentals in Vanderhoof &amp; Northern BC</h1>
-          <p class="hero__lead">Clean, well-maintained portable toilet and porta-potty rentals with reliable delivery, scheduled pumping, cleaning, and pickup for construction sites, industrial camps, commercial projects, and community events across Vanderhoof &amp; Northern BC.</p>
           <div class="hero__actions">
             <a class="btn btn--primary btn--lg btn--call" href="tel:+12506991847">
               <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1l-2.3 2.2z"/></svg>
               Call 1-250-699-1847
             </a>
-            <a class="btn btn--ghost btn--lg" href="#quote">Request a Quote</a>
           </div>
+          <form class="form form--quote-fast" id="quote-fast" action="https://formspree.io/f/xoewngzp" method="POST" data-endpoint="formspree" data-call-phone="1-250-699-1847" novalidate>
+            <h2 class="form__title">Request a Portable Toilet Quote</h2>
+            <div class="form__row">
+              <div class="field">
+                <label for="quote-fast-name">Name <span aria-hidden="true">*</span></label>
+                <input id="quote-fast-name" name="name" type="text" autocomplete="name" required>
+              </div>
+              <div class="field">
+                <label for="quote-fast-phone">Phone <span aria-hidden="true">*</span></label>
+                <input id="quote-fast-phone" name="phone" type="tel" autocomplete="tel" required>
+              </div>
+            </div>
+            <div class="field">
+              <label for="quote-fast-location">Location or town <span aria-hidden="true">*</span></label>
+              <input id="quote-fast-location" name="location" type="text" autocomplete="address-level2" required>
+            </div>
+            <div class="field">
+              <label for="quote-fast-details">Short job description <span aria-hidden="true">*</span></label>
+              <textarea id="quote-fast-details" name="details" rows="2" placeholder="Number of units, dates, and site location" required></textarea>
+            </div>
+            <input type="hidden" name="service" value="Porta-Potties &amp; Event Toilets">
+            <div class="hp" aria-hidden="true">
+              <label for="quote-fast-website">Leave this empty</label>
+              <input id="quote-fast-website" name="_gotcha" type="text" tabindex="-1" autocomplete="off">
+            </div>
+            <button class="btn btn--primary btn--lg btn--block" type="submit">Send Quote Request</button>
+            <p class="form__status" id="quote-fast-status" role="status" aria-live="polite"></p>
+            <p class="form__fine">Prefer to talk? Call <a class="nowrap" href="tel:+12506991847">1-250-699-1847</a>.</p>
+          </form>
+          <p class="hero__quote-link"><a class="btn btn--ghost btn--lg" href="#quote">Request a Quote</a></p>
+          <p class="hero__lead">Clean, well-maintained portable toilet and porta-potty rentals with reliable delivery, scheduled pumping, cleaning, and pickup for construction sites, industrial camps, commercial projects, and community events across Vanderhoof &amp; Northern BC.</p>
           <ul class="hero__points">
             <li>Clean, well-maintained units</li>
             <li>Scheduled pumping &amp; restocking</li>
@@ -293,8 +326,8 @@
 
         <div class="service-detail__media">
           <picture>
-            <source type="image/webp" srcset="/assets/images/janik-portable-toilets-orange.webp">
-            <img src="/assets/images/janik-portable-toilets-orange.jpg" width="1600" height="1042" loading="lazy" decoding="async" alt="Row of bright orange portable toilets with safety fencing" class="media--3x2">
+            <source type="image/webp" srcset="/assets/images/janik-portable-toilets-orange-800.webp">
+            <img src="/assets/images/janik-portable-toilets-orange-800.jpg" width="800" height="521" loading="lazy" decoding="async" alt="Row of bright orange portable toilets with safety fencing" class="media--3x2">
           </picture>
         </div>
       </div>
@@ -498,7 +531,7 @@
     <div class="container site-footer__grid site-footer__grid--4">
       <div>
         <a class="brand brand--footer" href="/">
-          <img class="brand__mark" src="/assets/images/janik-logo-smiley.webp" width="624" height="624" alt="" aria-hidden="true" loading="lazy" decoding="async">
+          <img class="brand__mark" src="/assets/images/janik-logo-smiley-96.webp" width="96" height="96" alt="" aria-hidden="true" loading="lazy" decoding="async">
           <span class="brand__text">
             <span class="brand__name">Janik Services</span>
             <span class="brand__sub">Ltd.</span>
@@ -562,5 +595,6 @@
 
   <script src="/assets/js/tracking.js" defer></script>
   <script src="/assets/js/main.js?v=3" defer></script>
+  <script src="/assets/js/service-quote.js" defer></script>
 </body>
 </html>
