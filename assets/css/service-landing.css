@@ -1,0 +1,129 @@
+/* Service ads landing pages. Loaded by the five Vanderhoof service pages that share this layout. */
+
+.page-service-landing .hero--sub .hero__copy {
+  max-width: 40rem;
+}
+
+.page-service-landing .hero__quote-link {
+  margin: 0 0 1rem;
+}
+
+.page-service-landing .hero__quote-link .btn {
+  width: 100%;
+}
+
+.page-service-landing .form--quote-fast {
+  margin: 0.85rem 0 1rem;
+  padding: 0.85rem 0.9rem 0.95rem;
+  scroll-margin-top: calc(var(--header-h) + 16px);
+}
+
+.page-service-landing .form--quote-fast .form__title {
+  font-size: 1.35rem;
+  margin-bottom: 0.55rem;
+}
+
+.page-service-landing .form--quote-fast .form__row {
+  grid-template-columns: 1fr 1fr;
+  gap: 0.6rem;
+}
+
+.page-service-landing .form--quote-fast .field {
+  gap: 0.18rem;
+  margin-bottom: 0.5rem;
+}
+
+.page-service-landing .form--quote-fast .field label {
+  font-size: 0.8rem;
+}
+
+.page-service-landing .form--quote-fast .field input,
+.page-service-landing .form--quote-fast .field textarea {
+  padding: 0.55rem 0.7rem;
+}
+
+.page-service-landing .form--quote-fast textarea {
+  min-height: 2.6rem;
+  resize: vertical;
+}
+
+.page-service-landing .form--quote-fast .btn {
+  min-height: 48px;
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.page-service-landing .form--quote-fast .form__fine {
+  margin-top: 0.5rem;
+  margin-bottom: 0;
+}
+
+.page-service-landing .hero__actions .btn--call {
+  min-height: 56px;
+}
+
+@media (min-width: 769px) {
+  .page-service-landing .hero--sub h1 {
+    font-size: clamp(2rem, 3.3vw, 2.85rem);
+  }
+
+  .page-service-landing .hero--sub .hero__inner {
+    align-items: flex-start;
+    padding-top: 1.6rem;
+    padding-bottom: 2rem;
+  }
+
+  .page-service-landing .hero--sub .hero__lead {
+    margin-top: 0.35rem;
+  }
+
+  .page-service-landing .hero__quote-link .btn {
+    width: auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .page-service-landing .breadcrumbs__list {
+    padding: 0.35rem 0;
+  }
+
+  .page-service-landing .hero.hero--sub {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .page-service-landing .hero--sub .hero__inner {
+    order: 1;
+    padding: 0.7rem 0 0.85rem;
+  }
+
+  .page-service-landing .hero--sub .hero__bg {
+    order: 2;
+  }
+
+  .page-service-landing .hero__copy .eyebrow { order: 1; }
+  .page-service-landing .hero h1 {
+    order: 2;
+    font-size: clamp(1.55rem, 7.2vw, 1.9rem);
+    margin-bottom: 0.55rem;
+  }
+
+  .page-service-landing .hero__actions {
+    order: 3;
+    margin: 0 0 0.55rem;
+  }
+
+  .page-service-landing .form--quote-fast { order: 4; }
+  .page-service-landing .hero__quote-link { order: 5; }
+  .page-service-landing .hero__lead { order: 6; }
+  .page-service-landing .hero__points { order: 7; }
+
+  .page-service-landing .hero__actions .btn--call {
+    padding: 0.95rem 1rem;
+    font-size: 1.22rem;
+  }
+
+  .page-service-landing .form--quote-fast {
+    margin: 0 0 0.7rem;
+  }
+}
